@@ -1,8 +1,10 @@
 /* 
+DISCLAIMER: THIS IS A PROGRAM THAT WAS ONLY EDITED BY MYSELF AND CONNOR MEYERS
+
  * tsh - A tiny shell program with job control
  * 
- * <[REDACTED] - [REDACTED_EMAIL]. [REDACTED_ID]>
- * <Connor Meyers - [REDACTED_EMAIL] [REDACTED_ID]>
+ * <Robert Meinhold - [EMAIL]. [ID]>
+ * <Connor Meyers - [EMAIL] [ID]>
  */
 #include <stdio.h>
 #include <stdlib.h>
